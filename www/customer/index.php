@@ -2023,6 +2023,9 @@ function renderModals(array $vehicles): void
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Redline · <?= e($currentLabel) ?></title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/dashboard.css?v=<?= @filemtime(__DIR__ . '/../assets/css/dashboard.css') ?: time() ?>">
   <link rel="stylesheet" href="../assets/css/cart-dropdown.css?v=<?= filemtime(__DIR__ . '/../assets/css/cart-dropdown.css') ?>">
   <?php if ($page === 'fabrication'): ?>
@@ -2040,8 +2043,8 @@ function renderModals(array $vehicles): void
 
   <aside class="sidebar glass" id="sidebar">
     <div class="brand">
-      <a href="../index.php" aria-label="Redline home">
-        <img class="brand-logo" src="../assets/images/redline-logo.png" alt="Redline">
+      <a href="../index.php" class="brand-logo" aria-label="Redline home">
+        <span class="logo-slashes" aria-hidden="true">///</span> REDLINE
       </a>
       <button type="button" class="mobile-close" id="menu-close" aria-label="Close menu"><?= icon('x') ?></button>
     </div>
