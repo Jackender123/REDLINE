@@ -930,7 +930,7 @@ function renderOverviewActiveVehicles(array $activeRepairs): void
     <section class="glass overview-active-vehicles" aria-label="Vehicles in the workshop">
       <div class="panel-heading">
         <div><p class="eyebrow">WORKSHOP TRACKING</p><h2>Vehicles being serviced</h2></div>
-        <span class="overview-active-total"><?= count($activeRepairs) ?> xe</span>
+        <span class="overview-active-total"><?= count($activeRepairs) ?> cars</span>
       </div>
       <?php if (!$activeRepairs): ?>
         <p class="overview-active-empty">None of your vehicles are currently being serviced.</p>
